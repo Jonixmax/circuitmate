@@ -56,5 +56,5 @@ pytest -q
 | Formato de respuesta variable | Formato fijo: resultado → procedimiento → componente → seguridad |
 | Si falla la fuente, inventa | Informa el fallo y marca la fórmula como *no verificada* |
 
-**Prueba sugerida**: pedir al agente *"¿Qué resistencia necesito para un LED rojo con 5 V a 10 mA?"* con y sin la skill (ver sección 5).
+**Prueba sugerida**: pedir al agente *"¿Qué resistencia necesito para un LED rojo con 5 V a 10 mA?"* con y sin la skill 
 
